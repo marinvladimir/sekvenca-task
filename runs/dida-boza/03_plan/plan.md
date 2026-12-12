@@ -1,72 +1,68 @@
 # Plan sadržaja
 
-Plan je napisan na vrlo tankoj podlozi, i to treba reći otvoreno. Analiza nema nijedan provjeren nalaz o Instagramu (feed, ton, formati i angažman su NEDOSTUPNI). Popis dopuštenih tvrdnji za sva tri proizvoda je prazan. Zato slajdovi ne sadrže nijednu činjenicu o proizvodima osim njihovih naziva (S1, S2, S3), a `claims_used` je svugdje prazan. Nema recepata ni serviranja, jer upotreba nije potvrđena. Nema tvrdnji o sastavu, podrijetlu, certifikatima, zdravlju ni sadržaju paketa. Teme slijede ciljeve iz brifa i sezonu. Danas je 26. studenoga, pa je naglasak na adventu i pripremi za blagdane. 1) Predstavljanje proizvoda: karusel koji redom imenuje tri proizvoda. 2) Interes za kupnju: karusel o poklonu s općenitim savjetima o darivanju, bez tvrdnji i bez opisa sadržaja paketa. 3) Reakcije i komentari: niz storyja s anketama i otvorenim pitanjem. Ton je topao i u „ti” obliku, kako traži brif (Brif: tone_notes). To je željeni smjer, a ne opažanje postojećih objava. Dida se ne prikazuje kao stvarna osoba i nema izmišljenih citata. Boje su iz izmjerene palete (bijela, tamna, bež, narančasti naglasak) i vrijede kao pretpostavka. Prije objave treba dobaviti opise proizvoda sa službene stranice i feed profila. Tek tada se mogu dodati recepti i konkretne tvrdnje.
+Polazište: odobrena analiza nema nijedan provjereni nalaz o Instagramu (S5 nedostupan, bez screenshotova i metrika). Popis dopuštenih tvrdnji je prazan za sva tri proizvoda. Zato plan svjesno ne iznosi nikakve činjenice o proizvodima osim službenih naziva (i količina koje su dio naziva: 240 g, 0,75 L) te kategorija iz URL-ova (ekološki džemovi, ekološki sokovi, mix paketi), što je jedini PROVJERENI nalaz (S1–S3). Svi `claims_used` su prazni. Svježinu ne donose tvrdnje o proizvodu nego blagdanski kontekst. Objavljujemo početkom prosinca, u adventu, kad se kupuju i pakiraju pokloni. Tri cilja iz brifa raspoređena su na tri formata: (1) karusel predstavlja Ekološki džem od smokve uz opće savjete za zamatanje staklenke kao poklona; vrijednost za spremanje dolazi iz savjeta koji nisu tvrdnje o proizvodu. (2) Niz storyja vodi Didin paket slastica prema webshopu (interes za kupnju) uz anketu „kome ide paket”. (3) Jedna slika „Smokva ili nar?” traži komentar jednom riječju. Ton je topao, domaći, s „ti”, rodno neutralan. Persona „Dide” se ne koristi i nikome se ne pripisuju izjave. Vizualno se držimo preporuke iz analize: bijela ili bež (#BFB396) podloga, tamni tekst (#210E08), narančasta #F15014 samo kao jedan naglasak po objavi, serif za naslove. Prije objave treba: pravno potvrditi korištenje riječi „ekološki” u copyju, dobaviti 9–12 screenshotova feeda i opise proizvoda (tada se mogu otključati recepti i sadržaj paketa).
 
-## Objava 1: Tri proizvoda za adventski stol
+## Objava 1: Staklenka koja se poklanja: Ekološki džem od smokve
 
-- **Cilj:** predstavljanje_proizvoda  ·  **Format:** karusel  ·  **Proizvod:** Ekološki džem od smokve | 240 g - Dida Boža; Ekološki sok nar 0,75 L - Dida Boža; Didin paket slastica | Dida Boža - Dida Boža
-- **Koncept:** Kratki karusel koji redom predstavlja tri proizvoda iz brifa, svaki na jednom slajdu s packshotom i punim nazivom. Cilj je da pratitelj zapamti imena proizvoda i spremi objavu za blagdanski izbor. Slajdovi nemaju tvrdnje o sastavu, okusu ni upotrebi. Nose ih samo naziv i toplo „ti” obraćanje.
-- **Zašto odgovara brendu:** Brif kao prvi cilj navodi predstavljanje proizvoda (Brif: goals). Jedino što je provjereno su nazivi i kategorije proizvoda (S1, S2, S3), pa objava ostaje na njima. Ton je topao i s „ti”, prema Brif: tone_notes. Pozadine su bijele i bež, uz jedan narančasti naglasak, što slijedi izmjerenu paletu (pretpostavka). Postoji i sezonski okvir: kraj studenoga i advent. (S1, S2, S3, Brif: goals, Brif: tone_notes, Analiza: paleta)
-- **KPI:** Omjer spremanja i dosega, uz broj klikova na poveznicu u biografiji prema webshopu.
-- **CTA:** Spremi objavu i reci nam u komentaru koji bi ti prvi došao na stol. Ponudu pogledaj na didaboza.hr.
-- **Hashtagovi:** #DidaBoža #advent #blagdani #pokloniZaBlagdane #ekološkiProizvodi
-- **Opis objave:** Topao, kratak opis u „ti” obliku. Kaže da se bliže blagdani i da su tu tri imena koja vrijedi zapamtiti: ekološki džem od smokve (240 g), ekološki sok od nara (0,75 L) i Didin paket slastica. Završava pitanjem koji bi ti prvi došao na stol. Bez cijena, okusa i serviranja.
-
-| # | Raspored | Naslov | Tekst | Tvrdnje |
-|---|---|---|---|---|
-| 1 | naslovnica (brand) | Upoznaj tri Didina proizvoda | Prolistaj i vidi što te čeka u ponudi. | — |
-| 2 | proizvod (svijetla) | Ekološki džem od smokve | Staklenka od 240 g. | — |
-| 3 | proizvod (bijela) | Ekološki sok od nara | Boca od 0,75 L. | — |
-| 4 | proizvod (svijetla) | Didin paket slastica | Za blagdane i za one do kojih ti je stalo. | — |
-| 5 | poziv (tamna) | Koji bi ti prvi došao na stol? | Spremi objavu, a cijelu ponudu pogledaj na didaboza.hr. | — |
-
-**Rizici:** Prazan popis tvrdnji: tekst smije sadržavati samo nazive proizvoda. Izbjegavamo opise okusa, sastava i upotrebe.; Riječ „ekološki” stoji samo u nazivu. Ne razrađujemo je i ne spominjemo certifikate ni EU znak dok se to pravno ne potvrdi.; Packshot s etiketama sadrži tekstove poput „No sugar added”. Slike treba kadrirati ili pripremiti tako da se ti natpisi ne čitaju kao naša tvrdnja, ili ih prije objave provjeriti.; Nema jasne reference za stil postojećeg feeda, pa je vizualni dojam pretpostavka.
-
-## Objava 2: Poklon do kojeg ti je stalo
-
-- **Cilj:** interes_za_kupnju  ·  **Format:** karusel  ·  **Proizvod:** Didin paket slastica | Dida Boža - Dida Boža
-- **Koncept:** Karusel o darivanju u adventu. Prva tri slajda daju općenite, toplo napisane savjete koje se isplati spremiti: pomisli na osobu, dodaj ručno napisanu poruku, ne ostavljaj do zadnjeg trenutka. Zatim se kao jedno rješenje pokazuje Didin paket slastica, bez ijedne tvrdnje o sadržaju, a na kraju poziv na označavanje osobe.
-- **Zašto odgovara brendu:** Drugi cilj iz brifa su blagdanski pokloni (Brif: goals). Analiza predlaže uokviriti poklon kao „za nekoga do koga ti je stalo” i ne obećavati sadržaj paketa dok se ne potvrdi sa stranice (Analiza: voice.do, S3). Savjeti o darivanju ne spominju svojstva proizvoda pa su sigurni, a ton je topao i u „ti” obliku. Sezona je advent. (S3, Brif: goals, Brif: tone_notes, Analiza: content_pillars (Blagdanski pokloni), Analiza: voice.do)
-- **KPI:** Broj spremanja i dijeljenja u porukama, te klikovi na poveznicu prema stranici paketa.
-- **CTA:** Označi osobu kojoj bi poklonio paket i spremi objavu za kasnije.
-- **Hashtagovi:** #DidaBoža #pokloniZaBlagdane #advent #idejaZaPoklon #blagdanskiPoklon
-- **Opis objave:** Topao opis u „ti” obliku: advent je tu i vrijeme je za darivanje. Kratko ponavlja savjete (osoba, rukom napisana poruka) i spominje Didin paket slastica kao jednu ideju. Ne navodi što paket sadrži, ni cijenu, ni rokove.
+- **Cilj:** predstavljanje_proizvoda  ·  **Format:** karusel  ·  **Proizvod:** Ekološki džem od smokve 240 g
+- **Koncept:** Predstavljamo Ekološki džem od smokve samo nazivom, količinom i kategorijom, a ostatak karusela su tri jednostavna, opća savjeta za zamatanje staklenke kao blagdanskog poklona (kraft papir i špaga, platno na poklopcu, kartica pisana rukom). Proizvod je u središtu, a korisnik dobiva razlog da spremi objavu, bez ijedne tvrdnje o sastavu, podrijetlu ili upotrebi.
+- **Zašto odgovara brendu:** Brif kao prvi cilj traži predstavljanje proizvoda, a kao inspiraciju toplu, tradicijsku estetiku. Analiza (stup „Proizvod u fokusu”, S1) dopušta samo naziv i potvrđene činjenice. Recept bi tražio tvrdnje o upotrebi, koje su za džem izričito zabranjene, pa smo umjesto recepta uzeli „pokloni se uokviruju kao za nekoga do koga ti je stalo” (voice.do). Savjeti o zamatanju odgovaraju sezoni (advent) i tradicijskom stilu (kraft, platno, špaga), a ne traže podatke o proizvodu. Paleta prati preporuku iz analize: svijetla podloga, tamni tekst, jedan narančasti naglasak. (S1, Analiza: teme (PROVJERENO, S1–S3), Analiza: content_pillars – Proizvod u fokusu, Blagdanski pokloni, Analiza: voice.do, Brif: goals, inspiration, tone_notes, Proizvodi: forbidden – Upotreba i serviranje (džem))
+- **KPI:** Primarno omjer spremanja i dosega (cilj ≥ 2 %). Sekundarno klikovi na poveznicu u profilu ili posjete stranici proizvoda S1 u 7 dana nakon objave te broj komentara na pitanje „Kome ide prva staklenka?”.
+- **CTA:** Spremi objavu za blagdansko zamatanje i napiši u komentar kome ide prva staklenka.
+- **Hashtagovi:** #didaboza #dzemodsmokve #smokva #blagdanskipokloni #zamatanjepoklona #poklonzablagdane #advent
+- **Opis objave:** Topao, razgovoran opis u „ti” obliku (3–5 kratkih rečenica). Advent je i vrijeme poklona „iz smočnice”, a staklenka lijepo zamotana kaže više od kupovne vrećice. Kratko ponovi tri savjeta u natuknicama, spomeni Ekološki džem od smokve 240 g samo punim nazivom, pozovi na spremanje i na komentar. Najviše 2 tematska emojija (🎁, 🧵). Bez riječi o okusu, sastavu, podrijetlu, receptu i upotrebi.
 
 | # | Raspored | Naslov | Tekst | Tvrdnje |
 |---|---|---|---|---|
-| 1 | naslovnica (brand) | Poklon do kojeg ti je stalo | Tri jednostavna koraka prije nego što zapakiraš. | — |
-| 2 | savjet (svijetla) | Prvo pomisli na osobu | Zamisli lice koje ćeš obradovati. Kad znaš kome daješ, izbor je puno lakši. | — |
-| 3 | savjet (bijela) | Dodaj nekoliko riječi rukom | Mala kartica s tvojim rukopisom često znači više od samog poklona. | — |
-| 4 | proizvod (svijetla) | Didin paket slastica | Za blagdane i za one do kojih ti je stalo. | — |
-| 5 | poziv (tamna) | Kome bi ti poklonio? | Označi osobu u komentaru, a paket pogledaj na didaboza.hr. | — |
+| 1 | naslovnica (svijetla) | Staklenka koja se poklanja | Upoznaj naš Ekološki džem od smokve i tri jednostavna načina da ga lijepo zamotaš. | — |
+| 2 | proizvod (bijela) | Ekološki džem od smokve | 240 g, iz naše kategorije ekoloških džemova. | — |
+| 3 | savjet (svijetla) | Kraft papir i špaga | Zamotaj staklenku u smeđi papir, zaveži je špagom i ostavi poklopac na vidiku. | — |
+| 4 | savjet (svijetla) | Komadić platna na poklopcu | Preko poklopca stavi krug lanenog ili kariranog platna i učvrsti ga vrpcom. | — |
+| 5 | savjet (svijetla) | Kartica pisana rukom | Dodaj malu karticu s nekoliko riječi za osobu kojoj poklanjaš. Te riječi se pamte. | — |
+| 6 | poziv (brand) | Kome ide prva staklenka? | Spremi objavu za blagdansko zamatanje i napiši nam u komentar. Ekološki džem od smokve potraži na didaboza.hr. | — |
 
-**Rizici:** Sadržaj paketa nije potvrđen: ne navodimo koje slastice ni koliko ih je, iako packshot prikazuje šest staklenki. Slajd s paketom ne smije imati opis sadržaja.; Ne spominjemo cijene, popuste, kodove ni rokove dostave.; Opći savjeti o darivanju su naše mišljenje, ne činjenice o proizvodu. Držimo ih kratkima i bez tvrdnji da poklon „djeluje” na osobu.; Ne pripisujemo izjave Didi ni kupcima.
+**Rizici:** Na packshotu se vide natpisi s etikete („Original Dalmatian recipe”, „DALMATIA”, EU eko znak). Ne prepisujemo ih u copy jer nisu na popisu dopuštenih tvrdnji; slika ostaje službena fotografija bez dorade.; Riječ „ekološki” koristimo samo kao dio službenog naziva i kategorije, bez razrade (certifikat, uzgoj). Prije objave treba pravna provjera prema napomeni iz zabrana.; Savjeti za zamatanje ne smiju skliznuti u tvrdnje o proizvodu (npr. „džem koji traje”, „savršen uz sir”). Copy smo provjerili riječ po riječ.; Izbjegavamo „domaće”, „ručno rađeno” i „obiteljski recept”, koji su izričito zabranjeni.; Rodno neutralan „ti” (npr. „Kome ide…” umjesto „Kome bi poklonio/la”) da tekst bude čitljiv na mobitelu.
 
-## Objava 3: Što prvo na blagdanski stol?
+## Objava 2: Kome ide Didin paket slastica? Blagdanski story niz
 
-- **Cilj:** reakcije_komentari  ·  **Format:** story_niz  ·  **Proizvod:** Ekološki džem od smokve | 240 g - Dida Boža; Ekološki sok nar 0,75 L - Dida Boža; Didin paket slastica | Dida Boža - Dida Boža
-- **Koncept:** Niz od četiri storyja za brze reakcije. Dvije ankete (džem ili sok; kome bi poklonio paket), otvoreno pitanje o blagdanskoj tradiciji uz odgovor u poruci te završna poveznica na webshop. Ankete ne traže nikakvu činjenicu o proizvodu, samo osobni izbor.
-- **Zašto odgovara brendu:** Treći cilj iz brifa su reakcije i komentari, a analiza predlaže pitanja poput „kome bi poklonio paket” i CTA kao pitanje u „ti” obliku, a ne prodajni poziv (Analiza: opportunities, content_pillars). Storyji su lagan format za interakciju. Provjereni podaci o angažmanu ne postoje, pa je format prijedlog, a ne nalaz. Sezonski okvir je advent. (S1, S2, S3, Brif: goals, Analiza: content_pillars (Pitanja i reakcije), Analiza: opportunities)
-- **KPI:** Broj glasova u anketama i odgovora na pitanje, te udio gledatelja koji dođu do zadnjeg kadra i kliknu poveznicu.
-- **CTA:** Glasaj u anketama i odgovori na pitanje o blagdanskoj tradiciji.
-- **Hashtagovi:** 
-- **Opis objave:** Za storyje nema opisa objave. Naljepnice su kratke i u „ti” obliku, a ton je toplo razgovorni. Pitanja traže osobni izbor, ne činjenice o proizvodima.
+- **Cilj:** interes_za_kupnju  ·  **Format:** story_niz  ·  **Proizvod:** Didin paket slastica
+- **Koncept:** Story niz od četiri kadra u kojem je Didin paket slastica blagdanski poklon. Prvi kadar je otkrivanje kutije (službeni packshot), zatim predstavljanje paketa nazivom i kategorijom, anketa „Kome ide ovaj paket?” i na kraju poveznica na stranicu proizvoda. Sadržaj paketa ne nabrajamo, nego pokazujemo službenu fotografiju i šaljemo na webshop.
+- **Zašto odgovara brendu:** Drugi cilj brifa su blagdanski pokloni, odnosno interes za kupnju. Analiza za taj stup predlaže upravo Didin paket slastica (S3) i upozorava da se sadržaj paketa ne opisuje dok se ne potvrdi. Zato tekst ostaje na nazivu i kategoriji „mix paketi”, a detalje preuzima webshop. Storyji s poveznicom najkraći su put od interesa do stranice proizvoda. Anketa daje lagan, „ti” orijentiran trenutak interakcije (voice.do: poklon „za nekoga do koga ti je stalo”) i podatke o tome kome publika kupuje poklone, što analiza navodi kao nepoznanicu. (S3, Analiza: content_pillars – Blagdanski pokloni, Analiza: opportunities – blagdanski sadržaj za Didin paket slastica, Analiza: publika (kupci poklona, PRETPOSTAVKA iz brifa), Proizvodi: forbidden – Sadržaj paketa (Didin paket slastica), Brif: goals)
+- **KPI:** Primarno stopa klikova na poveznicu u zadnjem kadru (klikovi / doseg 1. kadra). Sekundarno stopa zadržavanja od 1. do 4. kadra i broj odgovora na anketu.
+- **CTA:** Klikni na poveznicu i pogledaj Didin paket slastica na webshopu.
+- **Hashtagovi:** #didaboza #blagdanskipokloni #poklonzablagdane
+- **Opis objave:** Storyji nemaju klasični opis. Tekst na kadrovima je kratak, topao, s „ti”, bez nabrajanja sadržaja paketa i bez riječi o okusu, količini ili cijeni. Na zadnjem kadru je naljepnica-poveznica na stranicu proizvoda S3. Nakon objave niz spremiti u highlight „Pokloni”.
 
 | # | Raspored | Naslov | Tekst | Tvrdnje |
 |---|---|---|---|---|
-| 1 | story_anketa (svijetla) | Što prvo na blagdanski stol? |  Opcije: Ekološki džem od smokve / Ekološki sok od nara | — |
-| 2 | story_anketa (bijela) | Kome bi poklonio Didin paket slastica? |  Opcije: Nekome iz obitelji / Prijatelju / Sebi | — |
-| 3 | story_otkrivanje (brand) | Koja je tvoja blagdanska tradicija? | Odgovori nam na ovaj story. Rado ćemo pročitati. | — |
-| 4 | story_poveznica (tamna) | Cijela ponuda na didaboza.hr |  | — |
+| 1 | story_otkrivanje (svijetla) | Jedna kutija za tvoje drage | Tapni dalje i otkrij što smo pripremili za blagdane. | — |
+| 2 | proizvod (bijela) | Didin paket slastica | Iz naše kategorije mix paketa. Sve detalje o paketu naći ćeš na webshopu. | — |
+| 3 | story_anketa (svijetla) | Kome ide ovaj paket? |  Opcije: Obitelji / Prijateljima / Kolegama / Sebi | — |
+| 4 | story_poveznica (brand) | Pogledaj Didin paket slastica | Klikni na poveznicu i pogledaj paket na didaboza.hr. | — |
 
-**Rizici:** Ankete s nazivima proizvoda ne smiju implicirati svojstva (npr. „zdravije”, „bolje”). Opcije su samo puni nazivi.; Odgovori u porukama mogu sadržavati izjave stvarnih osoba. Ne smijemo ih objavljivati bez dozvole i ne smijemo ih predstavljati kao recenzije.; Kvizove s točnim odgovorom namjerno ne koristimo jer bi tražili činjenice koje nemamo.; Nema podataka o angažmanu profila, pa je očekivanje reakcija nesigurno.
+**Rizici:** Službena fotografija pokazuje staklenke i okuse u kutiji, ali opis paketa u izvoru nije potvrđen. Zato u tekstu ne navodimo okuse, broj staklenki ni težinu, nego samo naziv i kategoriju.; Na packshotu se vide natpisi „All natural”, „Ekološki proizvod” i „Original Dalmatian recipe”. Ne ponavljamo ih u tekstu jer nisu na popisu dopuštenih tvrdnji.; „Didin” je dio naziva proizvoda. Ne tvrdimo tko je Dida niti mu pripisujemo pripremu ili izjave (npr. izbjegavamo „Dida je spremio”).; Bez cijena, popusta, rokova dostave i „zadnji trenutak za narudžbu”, jer su promjenjivi i nisu potvrđeni.; Kod anketa paziti da opcije ne impliciraju svojstva proizvoda (npr. „za djecu”), jer sastav i alergeni nisu poznati.
+
+## Objava 3: Smokva ili nar? Pitanje za komentare
+
+- **Cilj:** reakcije_komentari  ·  **Format:** slika  ·  **Proizvod:** Ekološki sok od nara 0,75 L i Ekološki džem od smokve 240 g
+- **Koncept:** Jedna slika s dva službena packshota jedan uz drugi (staklenka džema od smokve i boca soka od nara) i velikim pitanjem „Smokva ili nar?”. Publika odgovara jednom riječju u komentaru. Blagdanski okvir „što ide prvo pod tvoj bor” čini pitanje sezonskim, a ne prodajnim.
+- **Zašto odgovara brendu:** Treći cilj brifa su reakcije i komentari. Analiza (stup „Pitanja i reakcije”, opportunities) preporučuje CTA u obliku pitanja u „ti” obliku, ne prodajni poziv. Dilema između dva proizvoda traži najmanji napor za odgovor (jedna riječ) i ne traži nikakvu tvrdnju osim naziva (S1, S2). Usput uvodi treći proizvod iz brifa, sok od nara, koji se ne pojavljuje u objavama 1 i 2. Format jedne slike dopunjuje karusel i storyje. (S1, S2, Analiza: content_pillars – Pitanja i reakcije, Analiza: opportunities – objave koje traže komentar, Analiza: voice.address = ti, Brif: goals (3))
+- **KPI:** Primarno omjer komentara i dosega (cilj ≥ 1 %). Sekundarno udio odgovora „smokva” i „nar” kao signal za buduće objave te broj dijeljenja u storyje.
+- **CTA:** Napiši u komentar: smokva ili nar?
+- **Hashtagovi:** #didaboza #smokva #nar #blagdanskipokloni #advent
+- **Opis objave:** Kratak, razigran opis u „ti” obliku (2–3 rečenice): blagdanski popis poklona i dvije opcije iz naše police. Ponovi pitanje i zamoli za odgovor jednom riječju: „smokva” ili „nar”. Oba proizvoda spomenuti punim nazivom. Bez opisa okusa („slatko”, „osvježavajuće”), zdravstvenih asocijacija i superlativa. Jedan ili dva emojija (🎄).
+
+| # | Raspored | Naslov | Tekst | Tvrdnje |
+|---|---|---|---|---|
+| 1 | poziv (svijetla) | Smokva ili nar? | Ekološki džem od smokve ili Ekološki sok od nara: što ide prvo pod tvoj bor? Odgovori jednom riječju u komentaru. Opcije: Smokva / Nar | — |
+
+**Rizici:** Sok od nara često se veže uz zdravstvene asocijacije (antioksidansi, imunitet). Ništa od toga ne spominjemo ni u slici ni u opisu, jer je izričito zabranjeno.; Etiketa soka sadrži „NO SUGAR ADDED” i slogan „Pametan izbor, moćan okus”. Ne citiramo ih jer nisu na popisu dopuštenih tvrdnji.; U odgovorima na komentare tim ne smije dodavati svojstva proizvoda. Treba pripremiti kratke, neutralne odgovore (npr. zahvala, upućivanje na stranicu proizvoda).; Bez riječi „najbolji”, „najukusniji” i usporedbi s drugim markama.
 
 ## Odbačene ideje
 
-- Karusel sa sezonskim receptom koji koristi džem od smokve i sok od nara (npr. adventski desert ili topli napitak). — Recept znači tvrdnje o upotrebi i serviranju, a one nisu navedene za nijedan proizvod (S1, S2 – zabranjeno: upotreba i serviranje). Popis dopuštenih tvrdnji je prazan. Ideja se vraća kad se opisi potvrde sa službene stranice.
-- Objava s pričom o „Didi” i „originalnom dalmatinskom receptu” (obiteljski recept, tradicija proizvodnje), s likom starca u šeširu s etikete. — Podrijetlo, način proizvodnje i priča o marki nisu potvrđeni. Natpis na pakiranju nije dopuštena tvrdnja, a ne smije se tvrditi tko je Dida Boža (zabrane za S3). Rizik je izmišljen lik ili citat.
-- Raspakiravanje paketa: „Što se krije u Didinu paketu” s imenovanjem okusa sa packshota. — Sadržaj paketa nije naveden na popisu tvrdnji, a iz naziva se ne smije zaključivati što paket sadrži (zabrane za S3). Okuse s fotografije ne smijemo prepisivati kao činjenice dok ih ne potvrdi službena stranica.
-- Edukativni karusel „Zašto je nar dobar za tebe” uz sok od nara. — To je zdravstvena tvrdnja iz općeg znanja, a za sok od nara ne postoji nijedna odobrena tvrdnja (zabrane za S2, Uredba 1924/2006). Odbačeno u cijelosti.
+- Sezonski recept-karusel (npr. kolač ili kroštule s džemom od smokve, preljev sa sokom od nara), kako predlažu inspiracija iz brifa i analiza. — Za džem je izričito zabranjeno navoditi upotrebu i serviranje („uz sir, na kruh, u desertima”) jer to izvor ne navodi. Za sok bi recept lako povukao tvrdnje o okusu ili sadržaju. Treba pričekati opise proizvoda sa službene stranice.
+- Raspakiravanje paketa „Što je u Didinom paketu?” s nabrajanjem okusa i broja staklenki prema službenoj fotografiji. — Sadržaj paketa nije naveden u izvoru S3, a zabrane izričito kažu da se ne smije zaključivati što paket sadrži. Detalje s fotografije ne pretvaramo u tvrdnje bez potvrde.
+- „Didin savjet” ili citat lika Dide Bože koji priča o smokvama i tradiciji u Dalmaciji. — Ne zna se postoji li stvarna osoba. Brif zabranjuje izjave stvarnih osoba, a zabrane i tvrdnje o tome tko je Dida, kakva je priča marke te o podrijetlu i „obiteljskom receptu”. Rizik od izmišljanja je prevelik.
 
 ## Provjera tvrdnji
 

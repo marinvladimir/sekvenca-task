@@ -1,0 +1,74 @@
+{
+  "findings": [
+    {
+      "check": "proizvod_tocan",
+      "status": "warn",
+      "slide": 3,
+      "detail": "Referentni proizvod (Ekološki sok Nar-šipak, 0,75 L) se ne pojavljuje ni na jednom slajdu. Na S3 i S4 je staklenka Ekološkog ekstra džema Smokva 240 g. To je stvarno pakiranje brenda: etiketa, boje i oblik izgledaju vjerno, nema izmišljenih predmeta. Ipak, slika ne odgovara dostavljenoj referenci. Na S3 i S4 je ista fotografija pa se ponavlja. Prijedlog: na S3 ili S4 stavi sok od nara jer se spominje u anketi na S1 i odgovara referenci. Druga mogućnost je zajednički prikaz džema i soka."
+    },
+    {
+      "check": "logo_tocan",
+      "status": "warn",
+      "slide": 1,
+      "detail": "Logo Dida Boža je na svim slajdovima i nije izobličen, ali je vrlo malen (oko 90 px širine). Na S1 je zlatni logo na bež pozadini slabog kontrasta, a na S3 se gubi na narančastoj pozadini. Osim toga, na oko 13 % visine ulazi u gornju zonu storyja, gdje ga mogu prekriti traka napretka i ime profila. Povećaj ga i spusti ispod sigurne zone."
+    },
+    {
+      "check": "citljivost",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Naslovi, tekst i opcije anketa su veliki i kontrastni na svim slajdovima. Ništa nije odrezano ni preklopljeno. @DIDABOZA na dnu je iznad zone za odgovor. Jedino logo slabo odskače od pozadine, što je opisano pod logo_tocan."
+    },
+    {
+      "check": "hijerarhija",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Svaki slajd ima jasan raspored: oznaka, naslov, pitanje ili tekst, a zatim anketa ili poziv. Svaki slajd nosi jednu poruku. Na S4 se DIDABOZA.HR ponavlja u naslovu i na gumbu. To je prihvatljivo jer će se gumb zamijeniti stikerom Link."
+    },
+    {
+      "check": "jezik_pravopis",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Dijakritici, padeži i interpunkcija su ispravni (»Što ide prvo na blagdanski stol?«, »Netko iz obitelji«, »Didin paket slastica«). Nema jedinica ni navodnika koje bi trebalo provjeriti."
+    },
+    {
+      "check": "prirodnost_hr",
+      "status": "warn",
+      "slide": 3,
+      "detail": "Obraća se dosljedno s »ti«, bez srbizama. U rečenici »rado ćemo pročitati« nedostaje objekt pa zvuči nedovršeno. Prirodnije je »rado ćemo je pročitati« ili »jedva čekamo čitati«. »Story« je uvriježen anglizam na Instagramu i prihvatljiv je."
+    },
+    {
+      "check": "ton_brenda",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Ton je topao i blizak, s razgovornim pitanjima o blagdanima, tradiciji i poklonu »za nekoga«. Nema pretjerivanja ni korporativnog tona, a teme obitelji i tradicije odgovaraju brendu."
+    },
+    {
+      "check": "vizualni_identitet",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Korištene su boje koje je odobrio čovjek (#F15014, #10080B, #BFB396) te bijela. Tipografija i raspored isti su na svim slajdovima: oznaka u obliku pilule, kondenzirani naslov s riječju u boji brenda, ukrasni krug u kutu. Niz je vizualno povezan."
+    },
+    {
+      "check": "tvrdnje_dopustene",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Nema cijena, popusta, kodova, superlativa ni zdravstvenih tvrdnji. Spominju se samo nazivi proizvoda iz analize brenda: »Ekološki džem od smokve«, »Ekološki sok od nara«, »Didin paket slastica«. O sadržaju paketa se ništa ne obećava."
+    },
+    {
+      "check": "cta_jasan",
+      "status": "warn",
+      "slide": 2,
+      "detail": "Cilj (reakcije i komentari) dobro podržavaju dvije ankete, poziv na odgovor na S3 i poveznica na S4. Na S2 grafika prikazuje samo dvije opcije, »Netko iz obitelji« i »Netko od prijatelja«, a u tekstu je predviđena i treća, »Ja«. Pri postavljanju stikera Poll treba dodati opciju »Ja« ili uskladiti tekst s grafikom."
+    }
+  ],
+  "language_fixes": [
+    {
+      "slide": 3,
+      "original": "Odgovori na ovaj story, rado ćemo pročitati.",
+      "suggestion": "Odgovori na ovaj story, rado ćemo je pročitati.",
+      "reason": "Glagolu »pročitati« nedostaje objekt (»je« znači tradiciju), pa rečenica zvuči nedovršeno."
+    }
+  ],
+  "overall": "Objava se može objaviti uz manje izmjene, nema grešaka koje bi je blokirale. Prije objave: (1) na S2 uskladi anketu, jer grafika prikazuje dvije opcije, a tekst predviđa tri (»Ja«); (2) povećaj logo, pojačaj mu kontrast i spusti ga ispod gornje sigurne zone storyja; (3) razmisli o tome da na S3 ili S4 umjesto ponovljenog džema staviš sok od nara iz reference; (4) jezična sitnica na S3: »rado ćemo je pročitati«.",
+  "post": 3
+}

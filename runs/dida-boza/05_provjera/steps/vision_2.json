@@ -1,0 +1,74 @@
+{
+  "findings": [
+    {
+      "check": "proizvod_tocan",
+      "status": "pass",
+      "slide": 4,
+      "detail": "Na S4 je Didin paket slastica isti kao na referenci: kartonska kutija Dida Boža sa šest staklenki (Marelica, Kupina, Jagoda, Smokva, Višnja, Šljiva). Raspored, boje i etikete su isti, ništa nije dodano ni izmišljeno."
+    },
+    {
+      "check": "logo_tocan",
+      "status": "warn",
+      "slide": 1,
+      "detail": "Logo stoji gore lijevo na svim slajdovima i nije izobličen, ali je vrlo malen (oko 10 % širine). Na S1 je zlatni logo na narančastoj podlozi slabog kontrasta, pa se na mobitelu teško čita. Bilo bi dobro malo ga povećati ili mu na S1 dati tamnu ili svijetlu podlogu."
+    },
+    {
+      "check": "citljivost",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Naslovi su veliki i kontrastni, a tekst je dovoljno velik za mobitel. Ništa nije odrezano ni preklopljeno. Dekorativni krug ide iza naslova na S3 i S4, ali je dovoljno blijed da ne smeta."
+    },
+    {
+      "check": "hijerarhija",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Na svakom slajdu je jasno što je oznaka ili broj koraka, što naslov s istaknutom riječi, a što tekst. Svaki slajd ima jednu poruku, a na S1 do S4 stoji oznaka „LISTAJ” koja vodi dalje."
+    },
+    {
+      "check": "jezik_pravopis",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Dijakritici su ispravni (ĆEŠ, RIJEČI, Označi), a padeži i interpunkcija također. Nema jedinica ni navodnika. Sitnica u opisu: hashtagovi nisu pisani dosljedno (#DidaBoža s dijakritikom, dok je profil @didaboza; #pokloniZaBlagdane počinje malim slovom)."
+    },
+    {
+      "check": "prirodnost_hr",
+      "status": "warn",
+      "slide": 1,
+      "detail": "Obraćanje s „ti” je dosljedno i nema srbizama. Naslov „Poklon do kojeg ti je stalo” doslovno znači da ti je stalo do samog poklona, a ne do osobe kojoj ga daješ. To se razilazi s okvirom brenda („za nekoga do koga ti je stalo”) i sa S4 i opisom. Treba preformulirati."
+    },
+    {
+      "check": "ton_brenda",
+      "status": "warn",
+      "slide": 2,
+      "detail": "Ton je topao, blizak i bez pretjerivanja. Savjeti na S2 i S3 su ipak općeniti i ničim ne nose domaći, tradicijski ni pripovjedački karakter brenda. Mogli bi biti iz bilo kojeg brenda. Pomogla bi kratka rečenica u domaćem tonu, bez izmišljenih izjava."
+    },
+    {
+      "check": "vizualni_identitet",
+      "status": "warn",
+      "slide": 3,
+      "detail": "S1, S2, S4 i S5 koriste zadanu paletu (#F15014, #BFB396, #10080B) i dosljednu tipografiju i raspored. S3 ima čisto bijelu podlogu s blijedoružičastim krugom, a te boje nema u paleti. Predlažem svijetlu #BFB396 ili narančastu podlogu da karusel bude ujednačen."
+    },
+    {
+      "check": "tvrdnje_dopustene",
+      "status": "pass",
+      "slide": 4,
+      "detail": "Proizvod se spominje samo nazivom „Didin paket slastica” i okvirom „za one do kojih ti je stalo”, što smjernice dopuštaju. Nema cijena, popusta, rokova dostave, sastava, superlativa ni zdravstvenih tvrdnji."
+    },
+    {
+      "check": "cta_jasan",
+      "status": "warn",
+      "slide": 5,
+      "detail": "Na S5 su dva poziva u jednoj rečenici: označi osobu i pogledaj paket na didaboza.hr. Adresa na grafici nije klikabilna. Opis spominje samo označavanje i spremanje, a stranicu ili poveznicu u biografiji ne spominje, iako je cilj interes za kupnju. U opis treba dodati npr. „Paket pronađi na didaboza.hr (poveznica u biografiji).”"
+    }
+  ],
+  "language_fixes": [
+    {
+      "slide": 1,
+      "original": "Poklon do kojeg ti je stalo",
+      "suggestion": "Poklon za nekoga do koga ti je stalo",
+      "reason": "Izvorna rečenica znači da ti je stalo do poklona, a ne do osobe. Prijedlog odgovara okviru brenda i tekstu na S4 i u opisu."
+    }
+  ],
+  "overall": "Objava se uz manje ispravke može objaviti, nema grešaka koje to priječe. Proizvod se slaže s referencom, tvrdnje su u dozvoljenim okvirima, a tekst je pravopisno ispravan i čitljiv. Prije objave: preformulirati naslov na S1 („Poklon za nekoga do koga ti je stalo”), uskladiti podlogu S3 s paletom i u opis dodati poziv na didaboza.hr ili poveznicu u biografiji. Poželjno je i povećati logo, osobito na S1, i dodati malo domaćeg, tradicijskog tona u savjete na S2 i S3.",
+  "post": 2
+}

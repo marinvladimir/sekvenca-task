@@ -1,0 +1,80 @@
+{
+  "findings": [
+    {
+      "check": "proizvod_tocan",
+      "status": "warn",
+      "slide": 4,
+      "detail": "S2: staklenka odgovara referenci. Oblik, narančasto-zelena etiketa, natpis „Ekološki ekstra DŽEM Smokva”, 240 g i EU eko oznaka su isti, ništa nije dodano. S3: boca s etiketom „Ekološki sok NAR-ŠIPAK” izgleda kao originalno pakiranje, ali za nju nisam imao referencu pa je nisam mogao usporediti. S4: kutija sa šest staklenki (Marelica, Kupina, Jagoda, Smokva, Višnja, Šljiva) piše se kao „Didin paket slastica”, a za nju nema reference. Naziv „slastice” uz paket koji izgleda kao paket džemova može navesti na krivi zaključak o sadržaju. Prije objave na didaboza.hr provjeri da fotografija prikazuje baš taj paket."
+    },
+    {
+      "check": "logo_tocan",
+      "status": "warn",
+      "slide": 1,
+      "detail": "Logo je na svim slajdovima i nije izobličen, ali je malen (oko 100 px širine), pa se na mobitelu „Dida Boža” teško čita. Na S1 zlatno-smeđi logo na narančastoj podlozi (#F15014) ima slab kontrast i gotovo se gubi. Logo je dobro vidljiv na pakiranjima na S2–S4."
+    },
+    {
+      "check": "citljivost",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Naslovi su veliki i kontrastni (bijelo ili crno na narančastoj, bež i tamnoj podlozi), a tekst ispod je dovoljno velik. Ništa nije odrezano ni preklopljeno. Jedina sitnica: broj slajda „01 / 05” na S1 je svijetao na narančastoj i slabo se vidi, ali je sporedan."
+    },
+    {
+      "check": "hijerarhija",
+      "status": "warn",
+      "slide": 5,
+      "detail": "S1–S4 imaju jasan red: naslov, pa kratke stavke, po jedna poruka po slajdu. Na S5 naslov „Koji bi došao prvi?” bez dodatka „na stol” nema jasan smisao (prvi kamo?). Pitanje stoji uz dva poziva (spremi, pogledaj web), pa nije jasno koja je glavna radnja. Stavka „Dida Boža” na S2 i S3 ponavlja logo i ništa ne dodaje."
+    },
+    {
+      "check": "jezik_pravopis",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Dijakritici su ispravni (DŽEM, EKOLOŠKI, DOŠAO, Boža), „tri Didina proizvoda” je pravilno sročeno, a razmaci uz jedinice „240 g” i „0,75 L” su ispravni, s decimalnim zarezom. Nema pravopisnih grešaka. Nejasnoća na S5 je stilska i obrađena je pod prirodnost i hijerarhiju."
+    },
+    {
+      "check": "prirodnost_hr",
+      "status": "warn",
+      "slide": 5,
+      "detail": "Dosljedno se koristi „ti”, nema srbizama. „Koji bi došao prvi?” zvuči nedovršeno i neprirodno, a u opisu stoji prirodnija rečenica „Koji bi ti prvi došao na stol?” i nju treba prenijeti na slajd. U opisu „tri imena koja vrijedi zapamtiti” zvuči kao reklamna fraza; prirodnije je npr. „tri stvari za tvoj blagdanski stol”."
+    },
+    {
+      "check": "ton_brenda",
+      "status": "warn",
+      "slide": 0,
+      "detail": "Prema analizi ton treba biti topao, domaći, blizak i pripovjedački. Slajdovi S2–S3 zvuče kao katalog („240 g • Dida Boža”) i nemaju ni malo topline ni priče. S4 („Za one do kojih ti je stalo”) i opis bolje pogađaju ton. Predlažem na S2 i S3 dodati kratku toplu rečenicu bez novih činjenica, npr. „Za palačinke, kolače ili jutarnji kruh” umjesto ponovljenog naziva brenda."
+    },
+    {
+      "check": "vizualni_identitet",
+      "status": "warn",
+      "slide": 3,
+      "detail": "Narančasta (#F15014), tamna (#10080B) i bež (#BFB396) dosljedno se koriste, a tipografija, motiv kruga, kartica s proizvodom i podnožje @DIDABOZA / LISTAJ isti su na svim slajdovima. S3 jedini ima bijelu podlogu umjesto bež (#BFB396), pa kvari ritam S2–S4. Bolje je izjednačiti podlogu."
+    },
+    {
+      "check": "tvrdnje_dopustene",
+      "status": "pass",
+      "slide": 0,
+      "detail": "Na popisu dopuštenih tvrdnji nema ničega, ali analiza brenda dopušta tvrdnje iz naziva proizvoda: „ekološki”, „džem od smokve 240 g”, „sok od nara 0,75 L” i „Didin paket slastica”. Samo se one koriste. Nema cijena, popusta, kodova, superlativa ni zdravstvenih tvrdnji. Paket je opisan kao poklon („za one do kojih ti je stalo”), bez obećanja o sadržaju."
+    },
+    {
+      "check": "cta_jasan",
+      "status": "warn",
+      "slide": 5,
+      "detail": "Cilj je predstaviti proizvode, a pozivi „spremi objavu” i „pogledaj ponudu na didaboza.hr” tome odgovaraju. Problemi: na slajdu nema poziva na komentar, iako je pitanje upravo za to; adresa didaboza.hr u opisu na Instagramu nije klikabilna pa bi trebalo dodati „poveznica je u profilu”; tri radnje odjednom razvodnjavaju poruku. Predlažem: „Napiši u komentaru i spremi objavu za blagdane.”"
+    }
+  ],
+  "language_fixes": [
+    {
+      "slide": 5,
+      "original": "Koji bi došao prvi?",
+      "suggestion": "Koji bi ti prvi došao na stol?",
+      "reason": "Bez „na stol” pitanje nema jasan smisao; ovako je i prirodnije i isto kao u opisu."
+    },
+    {
+      "slide": 0,
+      "original": "cijelu ponudu pogledaj na didaboza.hr",
+      "suggestion": "cijelu ponudu pogledaj na didaboza.hr (poveznica je u profilu)",
+      "reason": "Adresa u opisu na Instagramu nije klikabilna, pa treba reći gdje je poveznica."
+    }
+  ],
+  "overall": "Objava se može objaviti nakon manjih ispravaka, a ništa nije za „fail”. Džem na S2 odgovara referenci, tvrdnje su unutar dopuštenog, a jezik je ispravan. Prije objave treba provjeriti da fotografija paketa na S4 prikazuje baš „Didin paket slastica” i doraditi naslov na S5 („Koji bi ti prvi došao na stol?”). Preporuke: povećati logo ili mu popraviti kontrast na S1, izjednačiti podlogu na S3 s bež tonom te dodati malo topline na S2 i S3 umjesto ponovljenog „Dida Boža”.",
+  "post": 1
+}

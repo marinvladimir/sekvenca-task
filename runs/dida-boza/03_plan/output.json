@@ -1,297 +1,267 @@
 {
   "plan": {
-    "strategy_summary": "Plan je napisan na vrlo tankoj podlozi, i to treba reći otvoreno. Analiza nema nijedan provjeren nalaz o Instagramu (feed, ton, formati i angažman su NEDOSTUPNI). Popis dopuštenih tvrdnji za sva tri proizvoda je prazan. Zato slajdovi ne sadrže nijednu činjenicu o proizvodima osim njihovih naziva (S1, S2, S3), a `claims_used` je svugdje prazan. Nema recepata ni serviranja, jer upotreba nije potvrđena. Nema tvrdnji o sastavu, podrijetlu, certifikatima, zdravlju ni sadržaju paketa. Teme slijede ciljeve iz brifa i sezonu. Danas je 26. studenoga, pa je naglasak na adventu i pripremi za blagdane. 1) Predstavljanje proizvoda: karusel koji redom imenuje tri proizvoda. 2) Interes za kupnju: karusel o poklonu s općenitim savjetima o darivanju, bez tvrdnji i bez opisa sadržaja paketa. 3) Reakcije i komentari: niz storyja s anketama i otvorenim pitanjem. Ton je topao i u „ti” obliku, kako traži brif (Brif: tone_notes). To je željeni smjer, a ne opažanje postojećih objava. Dida se ne prikazuje kao stvarna osoba i nema izmišljenih citata. Boje su iz izmjerene palete (bijela, tamna, bež, narančasti naglasak) i vrijede kao pretpostavka. Prije objave treba dobaviti opise proizvoda sa službene stranice i feed profila. Tek tada se mogu dodati recepti i konkretne tvrdnje.",
+    "strategy_summary": "Polazište: odobrena analiza nema nijedan provjereni nalaz o Instagramu (S5 nedostupan, bez screenshotova i metrika). Popis dopuštenih tvrdnji je prazan za sva tri proizvoda. Zato plan svjesno ne iznosi nikakve činjenice o proizvodima osim službenih naziva (i količina koje su dio naziva: 240 g, 0,75 L) te kategorija iz URL-ova (ekološki džemovi, ekološki sokovi, mix paketi), što je jedini PROVJERENI nalaz (S1–S3). Svi `claims_used` su prazni. Svježinu ne donose tvrdnje o proizvodu nego blagdanski kontekst. Objavljujemo početkom prosinca, u adventu, kad se kupuju i pakiraju pokloni. Tri cilja iz brifa raspoređena su na tri formata: (1) karusel predstavlja Ekološki džem od smokve uz opće savjete za zamatanje staklenke kao poklona; vrijednost za spremanje dolazi iz savjeta koji nisu tvrdnje o proizvodu. (2) Niz storyja vodi Didin paket slastica prema webshopu (interes za kupnju) uz anketu „kome ide paket”. (3) Jedna slika „Smokva ili nar?” traži komentar jednom riječju. Ton je topao, domaći, s „ti”, rodno neutralan. Persona „Dide” se ne koristi i nikome se ne pripisuju izjave. Vizualno se držimo preporuke iz analize: bijela ili bež (#BFB396) podloga, tamni tekst (#210E08), narančasta #F15014 samo kao jedan naglasak po objavi, serif za naslove. Prije objave treba: pravno potvrditi korištenje riječi „ekološki” u copyju, dobaviti 9–12 screenshotova feeda i opise proizvoda (tada se mogu otključati recepti i sadržaj paketa).",
     "posts": [
       {
         "number": 1,
-        "title": "Tri proizvoda za adventski stol",
+        "title": "Staklenka koja se poklanja: Ekološki džem od smokve",
         "goal": "predstavljanje_proizvoda",
         "format": "karusel",
-        "product": "Ekološki džem od smokve | 240 g - Dida Boža; Ekološki sok nar 0,75 L - Dida Boža; Didin paket slastica | Dida Boža - Dida Boža",
-        "concept": "Kratki karusel koji redom predstavlja tri proizvoda iz brifa, svaki na jednom slajdu s packshotom i punim nazivom. Cilj je da pratitelj zapamti imena proizvoda i spremi objavu za blagdanski izbor. Slajdovi nemaju tvrdnje o sastavu, okusu ni upotrebi. Nose ih samo naziv i toplo „ti” obraćanje.",
-        "why_it_fits": "Brif kao prvi cilj navodi predstavljanje proizvoda (Brif: goals). Jedino što je provjereno su nazivi i kategorije proizvoda (S1, S2, S3), pa objava ostaje na njima. Ton je topao i s „ti”, prema Brif: tone_notes. Pozadine su bijele i bež, uz jedan narančasti naglasak, što slijedi izmjerenu paletu (pretpostavka). Postoji i sezonski okvir: kraj studenoga i advent.",
+        "product": "Ekološki džem od smokve 240 g",
+        "concept": "Predstavljamo Ekološki džem od smokve samo nazivom, količinom i kategorijom, a ostatak karusela su tri jednostavna, opća savjeta za zamatanje staklenke kao blagdanskog poklona (kraft papir i špaga, platno na poklopcu, kartica pisana rukom). Proizvod je u središtu, a korisnik dobiva razlog da spremi objavu, bez ijedne tvrdnje o sastavu, podrijetlu ili upotrebi.",
+        "why_it_fits": "Brif kao prvi cilj traži predstavljanje proizvoda, a kao inspiraciju toplu, tradicijsku estetiku. Analiza (stup „Proizvod u fokusu”, S1) dopušta samo naziv i potvrđene činjenice. Recept bi tražio tvrdnje o upotrebi, koje su za džem izričito zabranjene, pa smo umjesto recepta uzeli „pokloni se uokviruju kao za nekoga do koga ti je stalo” (voice.do). Savjeti o zamatanju odgovaraju sezoni (advent) i tradicijskom stilu (kraft, platno, špaga), a ne traže podatke o proizvodu. Paleta prati preporuku iz analize: svijetla podloga, tamni tekst, jedan narančasti naglasak.",
         "evidence": [
           "S1",
-          "S2",
-          "S3",
-          "Brif: goals",
-          "Brif: tone_notes",
-          "Analiza: paleta"
+          "Analiza: teme (PROVJERENO, S1–S3)",
+          "Analiza: content_pillars – Proizvod u fokusu, Blagdanski pokloni",
+          "Analiza: voice.do",
+          "Brif: goals, inspiration, tone_notes",
+          "Proizvodi: forbidden – Upotreba i serviranje (džem)"
         ],
-        "kpi": "Omjer spremanja i dosega, uz broj klikova na poveznicu u biografiji prema webshopu.",
+        "kpi": "Primarno omjer spremanja i dosega (cilj ≥ 2 %). Sekundarno klikovi na poveznicu u profilu ili posjete stranici proizvoda S1 u 7 dana nakon objave te broj komentara na pitanje „Kome ide prva staklenka?”.",
         "slides": [
           {
             "layout": "naslovnica",
-            "purpose": "Zaustaviti scroll i najaviti tri proizvoda uz sezonski okvir.",
-            "kicker": "Pred blagdane",
-            "headline": "Upoznaj tri Didina proizvoda",
-            "body": "Prolistaj i vidi što te čeka u ponudi.",
+            "purpose": "Zaustaviti skrolanje blagdanskim okvirom i najaviti korist (savjeti za zamatanje).",
+            "kicker": "Blagdanski pokloni",
+            "headline": "Staklenka koja se poklanja",
+            "body": "Upoznaj naš Ekološki džem od smokve i tri jednostavna načina da ga lijepo zamotaš.",
             "stat": "",
             "options": [],
             "product": "",
-            "background": "brand",
-            "claims_used": []
-          },
-          {
-            "layout": "proizvod",
-            "purpose": "Predstaviti prvi proizvod nazivom i packshotom.",
-            "kicker": "Džem",
-            "headline": "Ekološki džem od smokve",
-            "body": "Staklenka od 240 g.",
-            "stat": "",
-            "options": [],
-            "product": "Ekološki džem od smokve | 240 g - Dida Boža",
             "background": "svijetla",
             "claims_used": []
           },
           {
             "layout": "proizvod",
-            "purpose": "Predstaviti drugi proizvod nazivom i packshotom.",
-            "kicker": "Sok",
-            "headline": "Ekološki sok od nara",
-            "body": "Boca od 0,75 L.",
+            "purpose": "Predstaviti proizvod samo provjerenim podacima: naziv, količina, kategorija.",
+            "kicker": "Upoznaj",
+            "headline": "Ekološki džem od smokve",
+            "body": "240 g, iz naše kategorije ekoloških džemova.",
             "stat": "",
             "options": [],
-            "product": "Ekološki sok nar 0,75 L - Dida Boža",
+            "product": "Ekološki džem od smokve 240 g",
             "background": "bijela",
             "claims_used": []
           },
           {
-            "layout": "proizvod",
-            "purpose": "Predstaviti treći proizvod i najaviti poklon temu.",
-            "kicker": "Paket",
-            "headline": "Didin paket slastica",
-            "body": "Za blagdane i za one do kojih ti je stalo.",
+            "layout": "savjet",
+            "purpose": "Prvi spremljivi savjet u tradicijskoj estetici.",
+            "kicker": "Savjet 1",
+            "headline": "Kraft papir i špaga",
+            "body": "Zamotaj staklenku u smeđi papir, zaveži je špagom i ostavi poklopac na vidiku.",
             "stat": "",
             "options": [],
-            "product": "Didin paket slastica | Dida Boža - Dida Boža",
+            "product": "",
+            "background": "svijetla",
+            "claims_used": []
+          },
+          {
+            "layout": "savjet",
+            "purpose": "Drugi savjet, topao i domaći vizual.",
+            "kicker": "Savjet 2",
+            "headline": "Komadić platna na poklopcu",
+            "body": "Preko poklopca stavi krug lanenog ili kariranog platna i učvrsti ga vrpcom.",
+            "stat": "",
+            "options": [],
+            "product": "",
+            "background": "svijetla",
+            "claims_used": []
+          },
+          {
+            "layout": "savjet",
+            "purpose": "Treći savjet s emotivnim naglaskom, bez tvrdnji o proizvodu.",
+            "kicker": "Savjet 3",
+            "headline": "Kartica pisana rukom",
+            "body": "Dodaj malu karticu s nekoliko riječi za osobu kojoj poklanjaš. Te riječi se pamte.",
+            "stat": "",
+            "options": [],
+            "product": "",
             "background": "svijetla",
             "claims_used": []
           },
           {
             "layout": "poziv",
-            "purpose": "Potaknuti spremanje i odlazak na stranicu te prikupiti prvi komentar.",
-            "kicker": "Tvoj izbor",
-            "headline": "Koji bi ti prvi došao na stol?",
-            "body": "Spremi objavu, a cijelu ponudu pogledaj na didaboza.hr.",
+            "purpose": "Potaknuti spremanje i komentar te uputiti na webshop.",
+            "kicker": "Spremi za kasnije",
+            "headline": "Kome ide prva staklenka?",
+            "body": "Spremi objavu za blagdansko zamatanje i napiši nam u komentar. Ekološki džem od smokve potraži na didaboza.hr.",
             "stat": "",
             "options": [],
-            "product": "",
-            "background": "tamna",
+            "product": "Ekološki džem od smokve 240 g",
+            "background": "brand",
             "claims_used": []
           }
         ],
-        "caption_brief": "Topao, kratak opis u „ti” obliku. Kaže da se bliže blagdani i da su tu tri imena koja vrijedi zapamtiti: ekološki džem od smokve (240 g), ekološki sok od nara (0,75 L) i Didin paket slastica. Završava pitanjem koji bi ti prvi došao na stol. Bez cijena, okusa i serviranja.",
-        "cta": "Spremi objavu i reci nam u komentaru koji bi ti prvi došao na stol. Ponudu pogledaj na didaboza.hr.",
+        "caption_brief": "Topao, razgovoran opis u „ti” obliku (3–5 kratkih rečenica). Advent je i vrijeme poklona „iz smočnice”, a staklenka lijepo zamotana kaže više od kupovne vrećice. Kratko ponovi tri savjeta u natuknicama, spomeni Ekološki džem od smokve 240 g samo punim nazivom, pozovi na spremanje i na komentar. Najviše 2 tematska emojija (🎁, 🧵). Bez riječi o okusu, sastavu, podrijetlu, receptu i upotrebi.",
+        "cta": "Spremi objavu za blagdansko zamatanje i napiši u komentar kome ide prva staklenka.",
         "hashtags": [
-          "#DidaBoža",
-          "#advent",
-          "#blagdani",
-          "#pokloniZaBlagdane",
-          "#ekološkiProizvodi"
+          "#didaboza",
+          "#dzemodsmokve",
+          "#smokva",
+          "#blagdanskipokloni",
+          "#zamatanjepoklona",
+          "#poklonzablagdane",
+          "#advent"
         ],
         "risks": [
-          "Prazan popis tvrdnji: tekst smije sadržavati samo nazive proizvoda. Izbjegavamo opise okusa, sastava i upotrebe.",
-          "Riječ „ekološki” stoji samo u nazivu. Ne razrađujemo je i ne spominjemo certifikate ni EU znak dok se to pravno ne potvrdi.",
-          "Packshot s etiketama sadrži tekstove poput „No sugar added”. Slike treba kadrirati ili pripremiti tako da se ti natpisi ne čitaju kao naša tvrdnja, ili ih prije objave provjeriti.",
-          "Nema jasne reference za stil postojećeg feeda, pa je vizualni dojam pretpostavka."
+          "Na packshotu se vide natpisi s etikete („Original Dalmatian recipe”, „DALMATIA”, EU eko znak). Ne prepisujemo ih u copy jer nisu na popisu dopuštenih tvrdnji; slika ostaje službena fotografija bez dorade.",
+          "Riječ „ekološki” koristimo samo kao dio službenog naziva i kategorije, bez razrade (certifikat, uzgoj). Prije objave treba pravna provjera prema napomeni iz zabrana.",
+          "Savjeti za zamatanje ne smiju skliznuti u tvrdnje o proizvodu (npr. „džem koji traje”, „savršen uz sir”). Copy smo provjerili riječ po riječ.",
+          "Izbjegavamo „domaće”, „ručno rađeno” i „obiteljski recept”, koji su izričito zabranjeni.",
+          "Rodno neutralan „ti” (npr. „Kome ide…” umjesto „Kome bi poklonio/la”) da tekst bude čitljiv na mobitelu."
         ]
       },
       {
         "number": 2,
-        "title": "Poklon do kojeg ti je stalo",
+        "title": "Kome ide Didin paket slastica? Blagdanski story niz",
         "goal": "interes_za_kupnju",
-        "format": "karusel",
-        "product": "Didin paket slastica | Dida Boža - Dida Boža",
-        "concept": "Karusel o darivanju u adventu. Prva tri slajda daju općenite, toplo napisane savjete koje se isplati spremiti: pomisli na osobu, dodaj ručno napisanu poruku, ne ostavljaj do zadnjeg trenutka. Zatim se kao jedno rješenje pokazuje Didin paket slastica, bez ijedne tvrdnje o sadržaju, a na kraju poziv na označavanje osobe.",
-        "why_it_fits": "Drugi cilj iz brifa su blagdanski pokloni (Brif: goals). Analiza predlaže uokviriti poklon kao „za nekoga do koga ti je stalo” i ne obećavati sadržaj paketa dok se ne potvrdi sa stranice (Analiza: voice.do, S3). Savjeti o darivanju ne spominju svojstva proizvoda pa su sigurni, a ton je topao i u „ti” obliku. Sezona je advent.",
+        "format": "story_niz",
+        "product": "Didin paket slastica",
+        "concept": "Story niz od četiri kadra u kojem je Didin paket slastica blagdanski poklon. Prvi kadar je otkrivanje kutije (službeni packshot), zatim predstavljanje paketa nazivom i kategorijom, anketa „Kome ide ovaj paket?” i na kraju poveznica na stranicu proizvoda. Sadržaj paketa ne nabrajamo, nego pokazujemo službenu fotografiju i šaljemo na webshop.",
+        "why_it_fits": "Drugi cilj brifa su blagdanski pokloni, odnosno interes za kupnju. Analiza za taj stup predlaže upravo Didin paket slastica (S3) i upozorava da se sadržaj paketa ne opisuje dok se ne potvrdi. Zato tekst ostaje na nazivu i kategoriji „mix paketi”, a detalje preuzima webshop. Storyji s poveznicom najkraći su put od interesa do stranice proizvoda. Anketa daje lagan, „ti” orijentiran trenutak interakcije (voice.do: poklon „za nekoga do koga ti je stalo”) i podatke o tome kome publika kupuje poklone, što analiza navodi kao nepoznanicu.",
         "evidence": [
           "S3",
-          "Brif: goals",
-          "Brif: tone_notes",
-          "Analiza: content_pillars (Blagdanski pokloni)",
-          "Analiza: voice.do"
+          "Analiza: content_pillars – Blagdanski pokloni",
+          "Analiza: opportunities – blagdanski sadržaj za Didin paket slastica",
+          "Analiza: publika (kupci poklona, PRETPOSTAVKA iz brifa)",
+          "Proizvodi: forbidden – Sadržaj paketa (Didin paket slastica)",
+          "Brif: goals"
         ],
-        "kpi": "Broj spremanja i dijeljenja u porukama, te klikovi na poveznicu prema stranici paketa.",
+        "kpi": "Primarno stopa klikova na poveznicu u zadnjem kadru (klikovi / doseg 1. kadra). Sekundarno stopa zadržavanja od 1. do 4. kadra i broj odgovora na anketu.",
         "slides": [
           {
-            "layout": "naslovnica",
-            "purpose": "Otvoriti temu poklona i dati razlog za prolistavanje.",
-            "kicker": "Advent je tu",
-            "headline": "Poklon do kojeg ti je stalo",
-            "body": "Tri jednostavna koraka prije nego što zapakiraš.",
+            "layout": "story_otkrivanje",
+            "purpose": "Udica: znatiželja i blagdanski okvir, poziv na tap dalje.",
+            "kicker": "Blagdanski pokloni",
+            "headline": "Jedna kutija za tvoje drage",
+            "body": "Tapni dalje i otkrij što smo pripremili za blagdane.",
             "stat": "",
             "options": [],
-            "product": "",
-            "background": "brand",
-            "claims_used": []
-          },
-          {
-            "layout": "savjet",
-            "purpose": "Prvi savjet: krenuti od osobe.",
-            "kicker": "Korak 1",
-            "headline": "Prvo pomisli na osobu",
-            "body": "Zamisli lice koje ćeš obradovati. Kad znaš kome daješ, izbor je puno lakši.",
-            "stat": "",
-            "options": [],
-            "product": "",
+            "product": "Didin paket slastica",
             "background": "svijetla",
-            "claims_used": []
-          },
-          {
-            "layout": "savjet",
-            "purpose": "Drugi savjet: osobna poruka.",
-            "kicker": "Korak 2",
-            "headline": "Dodaj nekoliko riječi rukom",
-            "body": "Mala kartica s tvojim rukopisom često znači više od samog poklona.",
-            "stat": "",
-            "options": [],
-            "product": "",
-            "background": "bijela",
             "claims_used": []
           },
           {
             "layout": "proizvod",
-            "purpose": "Prikazati paket kao jedan od mogućih poklona, bez navođenja sadržaja.",
-            "kicker": "Ideja za poklon",
+            "purpose": "Predstaviti paket službenim packshotom i provjerenim podacima (naziv, kategorija).",
+            "kicker": "Upoznaj",
             "headline": "Didin paket slastica",
-            "body": "Za blagdane i za one do kojih ti je stalo.",
+            "body": "Iz naše kategorije mix paketa. Sve detalje o paketu naći ćeš na webshopu.",
             "stat": "",
             "options": [],
-            "product": "Didin paket slastica | Dida Boža - Dida Boža",
-            "background": "svijetla",
-            "claims_used": []
-          },
-          {
-            "layout": "poziv",
-            "purpose": "Potaknuti označavanje osobe i klik na stranicu.",
-            "kicker": "Tvoj red",
-            "headline": "Kome bi ti poklonio?",
-            "body": "Označi osobu u komentaru, a paket pogledaj na didaboza.hr.",
-            "stat": "",
-            "options": [],
-            "product": "",
-            "background": "tamna",
-            "claims_used": []
-          }
-        ],
-        "caption_brief": "Topao opis u „ti” obliku: advent je tu i vrijeme je za darivanje. Kratko ponavlja savjete (osoba, rukom napisana poruka) i spominje Didin paket slastica kao jednu ideju. Ne navodi što paket sadrži, ni cijenu, ni rokove.",
-        "cta": "Označi osobu kojoj bi poklonio paket i spremi objavu za kasnije.",
-        "hashtags": [
-          "#DidaBoža",
-          "#pokloniZaBlagdane",
-          "#advent",
-          "#idejaZaPoklon",
-          "#blagdanskiPoklon"
-        ],
-        "risks": [
-          "Sadržaj paketa nije potvrđen: ne navodimo koje slastice ni koliko ih je, iako packshot prikazuje šest staklenki. Slajd s paketom ne smije imati opis sadržaja.",
-          "Ne spominjemo cijene, popuste, kodove ni rokove dostave.",
-          "Opći savjeti o darivanju su naše mišljenje, ne činjenice o proizvodu. Držimo ih kratkima i bez tvrdnji da poklon „djeluje” na osobu.",
-          "Ne pripisujemo izjave Didi ni kupcima."
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Što prvo na blagdanski stol?",
-        "goal": "reakcije_komentari",
-        "format": "story_niz",
-        "product": "Ekološki džem od smokve | 240 g - Dida Boža; Ekološki sok nar 0,75 L - Dida Boža; Didin paket slastica | Dida Boža - Dida Boža",
-        "concept": "Niz od četiri storyja za brze reakcije. Dvije ankete (džem ili sok; kome bi poklonio paket), otvoreno pitanje o blagdanskoj tradiciji uz odgovor u poruci te završna poveznica na webshop. Ankete ne traže nikakvu činjenicu o proizvodu, samo osobni izbor.",
-        "why_it_fits": "Treći cilj iz brifa su reakcije i komentari, a analiza predlaže pitanja poput „kome bi poklonio paket” i CTA kao pitanje u „ti” obliku, a ne prodajni poziv (Analiza: opportunities, content_pillars). Storyji su lagan format za interakciju. Provjereni podaci o angažmanu ne postoje, pa je format prijedlog, a ne nalaz. Sezonski okvir je advent.",
-        "evidence": [
-          "S1",
-          "S2",
-          "S3",
-          "Brif: goals",
-          "Analiza: content_pillars (Pitanja i reakcije)",
-          "Analiza: opportunities"
-        ],
-        "kpi": "Broj glasova u anketama i odgovora na pitanje, te udio gledatelja koji dođu do zadnjeg kadra i kliknu poveznicu.",
-        "slides": [
-          {
-            "layout": "story_anketa",
-            "purpose": "Brza anketa koja traži izbor između dva proizvoda.",
-            "kicker": "Pitanje dana",
-            "headline": "Što prvo na blagdanski stol?",
-            "body": "",
-            "stat": "",
-            "options": [
-              "Ekološki džem od smokve",
-              "Ekološki sok od nara"
-            ],
-            "product": "",
-            "background": "svijetla",
-            "claims_used": []
-          },
-          {
-            "layout": "story_anketa",
-            "purpose": "Anketa o tome kome bi poklonio paket, da se vrati tema poklona.",
-            "kicker": "Još jedno",
-            "headline": "Kome bi poklonio Didin paket slastica?",
-            "body": "",
-            "stat": "",
-            "options": [
-              "Nekome iz obitelji",
-              "Prijatelju",
-              "Sebi"
-            ],
-            "product": "",
+            "product": "Didin paket slastica",
             "background": "bijela",
             "claims_used": []
           },
           {
-            "layout": "story_otkrivanje",
-            "purpose": "Otvoreno pitanje koje traži odgovor u poruci.",
+            "layout": "story_anketa",
+            "purpose": "Uključiti gledatelja i doznati kome publika kupuje poklone.",
             "kicker": "Reci nam",
-            "headline": "Koja je tvoja blagdanska tradicija?",
-            "body": "Odgovori nam na ovaj story. Rado ćemo pročitati.",
+            "headline": "Kome ide ovaj paket?",
+            "body": "",
             "stat": "",
-            "options": [],
+            "options": [
+              "Obitelji",
+              "Prijateljima",
+              "Kolegama",
+              "Sebi"
+            ],
             "product": "",
-            "background": "brand",
+            "background": "svijetla",
             "claims_used": []
           },
           {
             "layout": "story_poveznica",
-            "purpose": "Odvesti zainteresirane na webshop.",
-            "kicker": "Želiš pogledati?",
-            "headline": "Cijela ponuda na didaboza.hr",
-            "body": "",
+            "purpose": "Prevesti interes u posjet stranici proizvoda.",
+            "kicker": "Za tvoj popis poklona",
+            "headline": "Pogledaj Didin paket slastica",
+            "body": "Klikni na poveznicu i pogledaj paket na didaboza.hr.",
             "stat": "",
             "options": [],
-            "product": "",
-            "background": "tamna",
+            "product": "Didin paket slastica",
+            "background": "brand",
             "claims_used": []
           }
         ],
-        "caption_brief": "Za storyje nema opisa objave. Naljepnice su kratke i u „ti” obliku, a ton je toplo razgovorni. Pitanja traže osobni izbor, ne činjenice o proizvodima.",
-        "cta": "Glasaj u anketama i odgovori na pitanje o blagdanskoj tradiciji.",
-        "hashtags": [],
+        "caption_brief": "Storyji nemaju klasični opis. Tekst na kadrovima je kratak, topao, s „ti”, bez nabrajanja sadržaja paketa i bez riječi o okusu, količini ili cijeni. Na zadnjem kadru je naljepnica-poveznica na stranicu proizvoda S3. Nakon objave niz spremiti u highlight „Pokloni”.",
+        "cta": "Klikni na poveznicu i pogledaj Didin paket slastica na webshopu.",
+        "hashtags": [
+          "#didaboza",
+          "#blagdanskipokloni",
+          "#poklonzablagdane"
+        ],
         "risks": [
-          "Ankete s nazivima proizvoda ne smiju implicirati svojstva (npr. „zdravije”, „bolje”). Opcije su samo puni nazivi.",
-          "Odgovori u porukama mogu sadržavati izjave stvarnih osoba. Ne smijemo ih objavljivati bez dozvole i ne smijemo ih predstavljati kao recenzije.",
-          "Kvizove s točnim odgovorom namjerno ne koristimo jer bi tražili činjenice koje nemamo.",
-          "Nema podataka o angažmanu profila, pa je očekivanje reakcija nesigurno."
+          "Službena fotografija pokazuje staklenke i okuse u kutiji, ali opis paketa u izvoru nije potvrđen. Zato u tekstu ne navodimo okuse, broj staklenki ni težinu, nego samo naziv i kategoriju.",
+          "Na packshotu se vide natpisi „All natural”, „Ekološki proizvod” i „Original Dalmatian recipe”. Ne ponavljamo ih u tekstu jer nisu na popisu dopuštenih tvrdnji.",
+          "„Didin” je dio naziva proizvoda. Ne tvrdimo tko je Dida niti mu pripisujemo pripremu ili izjave (npr. izbjegavamo „Dida je spremio”).",
+          "Bez cijena, popusta, rokova dostave i „zadnji trenutak za narudžbu”, jer su promjenjivi i nisu potvrđeni.",
+          "Kod anketa paziti da opcije ne impliciraju svojstva proizvoda (npr. „za djecu”), jer sastav i alergeni nisu poznati."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Smokva ili nar? Pitanje za komentare",
+        "goal": "reakcije_komentari",
+        "format": "slika",
+        "product": "Ekološki sok od nara 0,75 L i Ekološki džem od smokve 240 g",
+        "concept": "Jedna slika s dva službena packshota jedan uz drugi (staklenka džema od smokve i boca soka od nara) i velikim pitanjem „Smokva ili nar?”. Publika odgovara jednom riječju u komentaru. Blagdanski okvir „što ide prvo pod tvoj bor” čini pitanje sezonskim, a ne prodajnim.",
+        "why_it_fits": "Treći cilj brifa su reakcije i komentari. Analiza (stup „Pitanja i reakcije”, opportunities) preporučuje CTA u obliku pitanja u „ti” obliku, ne prodajni poziv. Dilema između dva proizvoda traži najmanji napor za odgovor (jedna riječ) i ne traži nikakvu tvrdnju osim naziva (S1, S2). Usput uvodi treći proizvod iz brifa, sok od nara, koji se ne pojavljuje u objavama 1 i 2. Format jedne slike dopunjuje karusel i storyje.",
+        "evidence": [
+          "S1",
+          "S2",
+          "Analiza: content_pillars – Pitanja i reakcije",
+          "Analiza: opportunities – objave koje traže komentar",
+          "Analiza: voice.address = ti",
+          "Brif: goals (3)"
+        ],
+        "kpi": "Primarno omjer komentara i dosega (cilj ≥ 1 %). Sekundarno udio odgovora „smokva” i „nar” kao signal za buduće objave te broj dijeljenja u storyje.",
+        "slides": [
+          {
+            "layout": "poziv",
+            "purpose": "Jednim pitanjem potaknuti komentar od jedne riječi, s oba proizvoda na slici.",
+            "kicker": "Blagdanska dilema",
+            "headline": "Smokva ili nar?",
+            "body": "Ekološki džem od smokve ili Ekološki sok od nara: što ide prvo pod tvoj bor? Odgovori jednom riječju u komentaru.",
+            "stat": "",
+            "options": [
+              "Smokva",
+              "Nar"
+            ],
+            "product": "Ekološki sok od nara 0,75 L i Ekološki džem od smokve 240 g",
+            "background": "svijetla",
+            "claims_used": []
+          }
+        ],
+        "caption_brief": "Kratak, razigran opis u „ti” obliku (2–3 rečenice): blagdanski popis poklona i dvije opcije iz naše police. Ponovi pitanje i zamoli za odgovor jednom riječju: „smokva” ili „nar”. Oba proizvoda spomenuti punim nazivom. Bez opisa okusa („slatko”, „osvježavajuće”), zdravstvenih asocijacija i superlativa. Jedan ili dva emojija (🎄).",
+        "cta": "Napiši u komentar: smokva ili nar?",
+        "hashtags": [
+          "#didaboza",
+          "#smokva",
+          "#nar",
+          "#blagdanskipokloni",
+          "#advent"
+        ],
+        "risks": [
+          "Sok od nara često se veže uz zdravstvene asocijacije (antioksidansi, imunitet). Ništa od toga ne spominjemo ni u slici ni u opisu, jer je izričito zabranjeno.",
+          "Etiketa soka sadrži „NO SUGAR ADDED” i slogan „Pametan izbor, moćan okus”. Ne citiramo ih jer nisu na popisu dopuštenih tvrdnji.",
+          "U odgovorima na komentare tim ne smije dodavati svojstva proizvoda. Treba pripremiti kratke, neutralne odgovore (npr. zahvala, upućivanje na stranicu proizvoda).",
+          "Bez riječi „najbolji”, „najukusniji” i usporedbi s drugim markama."
         ]
       }
     ],
     "rejected_ideas": [
       {
-        "idea": "Karusel sa sezonskim receptom koji koristi džem od smokve i sok od nara (npr. adventski desert ili topli napitak).",
-        "reason": "Recept znači tvrdnje o upotrebi i serviranju, a one nisu navedene za nijedan proizvod (S1, S2 – zabranjeno: upotreba i serviranje). Popis dopuštenih tvrdnji je prazan. Ideja se vraća kad se opisi potvrde sa službene stranice."
+        "idea": "Sezonski recept-karusel (npr. kolač ili kroštule s džemom od smokve, preljev sa sokom od nara), kako predlažu inspiracija iz brifa i analiza.",
+        "reason": "Za džem je izričito zabranjeno navoditi upotrebu i serviranje („uz sir, na kruh, u desertima”) jer to izvor ne navodi. Za sok bi recept lako povukao tvrdnje o okusu ili sadržaju. Treba pričekati opise proizvoda sa službene stranice."
       },
       {
-        "idea": "Objava s pričom o „Didi” i „originalnom dalmatinskom receptu” (obiteljski recept, tradicija proizvodnje), s likom starca u šeširu s etikete.",
-        "reason": "Podrijetlo, način proizvodnje i priča o marki nisu potvrđeni. Natpis na pakiranju nije dopuštena tvrdnja, a ne smije se tvrditi tko je Dida Boža (zabrane za S3). Rizik je izmišljen lik ili citat."
+        "idea": "Raspakiravanje paketa „Što je u Didinom paketu?” s nabrajanjem okusa i broja staklenki prema službenoj fotografiji.",
+        "reason": "Sadržaj paketa nije naveden u izvoru S3, a zabrane izričito kažu da se ne smije zaključivati što paket sadrži. Detalje s fotografije ne pretvaramo u tvrdnje bez potvrde."
       },
       {
-        "idea": "Raspakiravanje paketa: „Što se krije u Didinu paketu” s imenovanjem okusa sa packshota.",
-        "reason": "Sadržaj paketa nije naveden na popisu tvrdnji, a iz naziva se ne smije zaključivati što paket sadrži (zabrane za S3). Okuse s fotografije ne smijemo prepisivati kao činjenice dok ih ne potvrdi službena stranica."
-      },
-      {
-        "idea": "Edukativni karusel „Zašto je nar dobar za tebe” uz sok od nara.",
-        "reason": "To je zdravstvena tvrdnja iz općeg znanja, a za sok od nara ne postoji nijedna odobrena tvrdnja (zabrane za S2, Uredba 1924/2006). Odbačeno u cijelosti."
+        "idea": "„Didin savjet” ili citat lika Dide Bože koji priča o smokvama i tradiciji u Dalmaciji.",
+        "reason": "Ne zna se postoji li stvarna osoba. Brif zabranjuje izjave stvarnih osoba, a zabrane i tvrdnje o tome tko je Dida, kakva je priča marke te o podrijetlu i „obiteljskom receptu”. Rizik od izmišljanja je prevelik."
       }
     ]
   },
